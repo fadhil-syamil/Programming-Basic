@@ -1,0 +1,6 @@
+#Muhammad_Fadhil_As-Syamil
+
+nama = input("Halo, Masukkan nama anda: ")
+tahun = int(input("Masukkan tahun kelahiran Anda: "))
+umur = int(2025 - tahun)
+print(f"Selamat datang Paduka {nama}, Umur mu adalah {umur}, kamu lahiran tahun {tahun}")

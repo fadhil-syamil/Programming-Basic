@@ -1,0 +1,23 @@
+a = "Hello"
+b = 'Halo'
+
+print(type(a))
+print(type(b))
+
+a = "Hello, World!"
+
+print(len(a))
+
+
+a = '''Ini adalah contoh
+dari multiline
+string'''
+
+print(a)
+
+a = "Halo, selamat pagi"
+
+print(a.upper() [:5])
+
+if nilai = 9
+    print("Ganjil")
